@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIKRO AI – własna sztuczna inteligencja</title>
+<meta name="description" content="MIKRO AI STUDIO – laboratorium do budowania, trenowania i testowania własnych modeli językowych od zera.">
+<meta property="og:title" content="MIKRO AI">
+<meta property="og:description" content="Własna AI. Własne modele. Własne zasady.">
+<meta property="og:image" content="assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/logo_dark.svg" alt="" width="34" height="34"><span>MIKRO <b>AI</b></span></a>
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
+  <nav>
+    <a href="#o-projekcie">O MIKRO AI</a><a href="#podglad">Podgląd</a><a href="#rozwoj">Rozwój</a>
+    <a href="#modele">Modele</a><a href="#statystyki">Statystyki</a><a href="#wersje">Wersje</a>
+    <a href="#dokumentacja">Dokumentacja</a><a href="#info">Informacje</a>
+  </nav>
+</header>
+
+<section id="top" class="hero">
+  <canvas id="net"></canvas>
+  <div class="hero-in">
+    <img class="hero-logo" src="assets/logo_dark.svg" alt="Logo MIKRO AI" width="150" height="150">
+    <h1>MIKRO <span>AI</span></h1>
+    <p class="tag">Własna sztuczna inteligencja. Własne modele. Własne zasady.</p>
+    <p class="lead">MIKRO AI STUDIO to laboratorium, w którym model językowy rośnie od losowych wag do pierwszych
+      zdań po polsku – na zwykłym laptopie, bez gotowych modeli i bez chmury.</p>
+    <div class="cta"><a class="btn primary" href="#podglad">Zobacz aplikację</a><a class="btn" href="#rozwoj">Postęp rozwoju</a></div>
+  </div>
+</section>
+
+<section id="o-projekcie" class="wrap">
+  <h2 class="reveal">O MIKRO AI</h2>
+  <div class="grid3">
+    <div class="card reveal"><div class="ic">🧠</div><h3>Od zera</h3><p>Własny decoder-only Transformer: embeddingi, RoPE,
+      causal multi-head attention, FFN, LayerNorm, połączenia rezydualne. Start od losowych wag – żadnych modeli pretrained.</p></div>
+    <div class="card reveal"><div class="ic">🔤</div><h3>Własny tokenizer</h3><p>Tokenizacja znakowa, słowna i BPE,
+      budowana na Twoich danych. Polskie znaki to pełnoprawne symbole, a tokeny specjalne PAD/UNK/BOS/EOS są zawsze na miejscu.</p></div>
+    <div class="card reveal"><div class="ic">🎓</div><h3>Uczciwe testy</h3><p>Umiejętność jest „potwierdzona” dopiero po
+      testach na danych odłożonych od treningu: odmiana, rodzaje, czasy, kolejność słów, kontekst i spójność.</p></div>
+    <div class="card reveal"><div class="ic">⚡</div><h3>Na laptopie</h3><p>Mixed precision (bf16), gradient accumulation,
+      gradient checkpointing i pilnowany limit VRAM (domyślnie 3 GB), żeby trening nie zablokował komputera.</p></div>
+    <div class="card reveal"><div class="ic">🔒</div><h3>Prywatnie</h3><p>Datasety, rozmowy i checkpointy zostają na
+      komputerze. Strona pokazuje tylko to, co sam wybierzesz do publikacji.</p></div>
+    <div class="card reveal"><div class="ic">🌐</div><h3>Internet pod kontrolą</h3><p>Wyszukiwanie i czytanie stron tylko
+      na żądanie. Każde pobranie pliku wymaga osobnej zgody – i nic nie jest uruchamiane automatycznie.</p></div>
+  </div>
+</section>
+
+<section id="podglad" class="wrap">
+  <h2 class="reveal">Podgląd aplikacji <span class="demo-badge">DEMO</span></h2>
+  <p class="muted reveal">Poniższe ekrany to <b>demonstracja z przykładowymi danymi</b>. Strona nie łączy się z żadnym
+    komputerem ani z silnikiem treningowym – prawdziwa aplikacja działa lokalnie.</p>
+  <div class="app reveal">
+    <aside class="app-side">
+      <div class="app-brand"><img src="assets/logo_dark.svg" alt="" width="24"> MIKRO AI <small>STUDIO</small></div>
+      <button data-s="dash" class="on">◈ Dashboard</button><button data-s="chat">💬 Chat</button>
+      <button data-s="train">⚡ Training</button><button data-s="learn">🎓 Nauka</button>
+      <button data-s="factory">🏭 Model Factory</button><button data-s="gpu">📈 GPU Monitor</button>
+    </aside>
+    <div class="app-main">
+      <div class="demo-ribbon">DEMO – przykładowe dane</div>
+      <div class="screen on" id="s-dash">
+        <h4>Dashboard</h4>
+        <div class="kpis"><div><small>Model</small><b>🧠 MIKRO-1</b></div><div><small>Parametry</small><b>1.04M</b></div>
+          <div><small>Val loss</small><b>1.85</b></div><div><small>VRAM</small><b>0.2 / 3.0 GB</b></div></div>
+        <div class="demo-bar"><span>MIKRO AI – ROZWÓJ</span><div><i style="width:45%"></i></div><b>45%</b></div>
+        <svg class="spark" viewBox="0 0 300 80" preserveAspectRatio="none"><polyline points="0,8 20,30 40,48 60,55 90,61 130,64 170,66 220,67 300,68" /></svg>
+      </div>
+      <div class="screen" id="s-chat">
+        <h4>Chat</h4>
+        <div class="bubble u">Co robi mama?</div>
+        <div class="bubble b">Mama gotuje zupę w kuchni.<small>pewność 41% · krok 300</small></div>
+        <div class="bubble u">Kto jest prezydentem Francji?</div>
+        <div class="bubble b">Nie wiem. Nie mam takich informacji w moich danych.<small>pewność 58% · krok 300</small></div>
+        <div class="typing"><span></span><span></span><span></span></div>
+      </div>
+      <div class="screen" id="s-train">
+        <h4>Training</h4>
+        <div class="kpis"><div><small>Krok</small><b id="d-step">0/300</b></div><div><small>Loss</small><b id="d-loss">8.52</b></div>
+          <div><small>Tokeny</small><b id="d-tok">0</b></div><div><small>ETA</small><b id="d-eta">41 s</b></div></div>
+        <div class="demo-bar"><span>postęp</span><div><i id="d-prog" style="width:0%"></i></div><b id="d-pct">0%</b></div>
+        <svg class="spark" viewBox="0 0 300 80" preserveAspectRatio="none"><polyline id="d-line" points="0,5" /></svg>
+      </div>
+      <div class="screen" id="s-learn">
+        <h4>Nauka – umiejętności</h4>
+        <ul class="skills">
+          <li><span>Odmiana rzeczowników</span><em class="ok">Potwierdzona testami</em></li>
+          <li><span>Odmiana czasowników</span><em class="ok">Potwierdzona testami</em></li>
+          <li><span>Rodzaje gramatyczne</span><em class="mid">Testowana</em></li>
+          <li><span>Zależności między wyrazami</span><em class="bad">Wymaga poprawy</em></li>
+          <li><span>Spójność wypowiedzi</span><em class="bad">Wymaga poprawy</em></li>
+          <li><span>Wykorzystanie kontekstu</span><em class="ok">Potwierdzona testami</em></li>
+        </ul>
+      </div>
+      <div class="screen" id="s-factory">
+        <h4>Model Factory</h4>
+        <label class="pw">Moc modelu: <b id="pw-v">10%</b><input id="pw" type="range" min="1" max="100" value="10"></label>
+        <p id="pw-d" class="muted"></p>
+        <div class="kpis"><div><small>Warstwy</small><b id="pw-l"></b></div><div><small>Embedding</small><b id="pw-e"></b></div>
+          <div><small>Kontekst</small><b id="pw-c"></b></div><div><small>Parametry</small><b id="pw-p"></b></div></div>
+      </div>
+      <div class="screen" id="s-gpu">
+        <h4>GPU Monitor</h4>
+        <div class="kpis"><div><small>GPU</small><b>RTX 5060 Laptop</b></div><div><small>VRAM</small><b>8 GB</b></div>
+          <div><small>Limit treningu</small><b>3.0 GB</b></div><div><small>Użycie</small><b id="g-u">62%</b></div></div>
+        <div class="bars" id="g-bars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rozwoj" class="wrap">
+  <h2 class="reveal">Aktualny rozwój</h2>
+  <div class="card big reveal">
+    <div class="devbar-head"><span>MIKRO AI – ROZWÓJ</span><b id="dev-pct">–</b></div>
+    <div class="devbar"><i id="dev-fill"></i></div>
+    <p class="mono" id="dev-ascii">[░░░░░░░░░░░░░░░░░░░░]</p>
+    <p class="muted" id="dev-note">Pasek pokazuje realizację zdefiniowanych celów technicznych (architektura, trening,
+      walidacja, testy, stabilność). Nigdy nie jest ustawiany na 100% automatycznie.</p>
+    <ul class="milestones" id="milestones"></ul>
+  </div>
+</section>
+
+<section id="modele" class="wrap">
+  <h2 class="reveal">Modele</h2>
+  <div class="grid3" id="models"><div class="card muted">Brak opublikowanych modeli. Publikacja jest opcjonalna i
+    domyślnie wyłączona w aplikacji (Settings → Synchronizacja).</div></div>
+</section>
+
+<section id="statystyki" class="wrap">
+  <h2 class="reveal">Statystyki</h2>
+  <div class="stats reveal">
+    <div><b id="st-models">–</b><span>opublikowanych modeli</span></div>
+    <div><b id="st-tokens">–</b><span>przetworzonych tokenów</span></div>
+    <div><b id="st-steps">–</b><span>kroków treningu</span></div>
+    <div><b id="st-skills">–</b><span>potwierdzonych umiejętności</span></div>
+  </div>
+  <p class="muted center" id="st-updated">Dane pochodzą z pliku data/status.json eksportowanego z aplikacji.</p>
+</section>
+
+<section id="wersje" class="wrap">
+  <h2 class="reveal">Historia wersji</h2>
+  <div class="timeline reveal">
+    <div><b>1.0.0</b><span>2026-12-19</span><p>Pierwsza pełna wersja MIKRO AI STUDIO: Transformer od zera, tokenizer BPE,
+      trening z limitem VRAM, Chat, Nauka z testami wiedzy, Model Factory, Datasets, Experiments, Checkpoints,
+      GPU Monitor, Internet ze zgodą na pobieranie, raporty TXT/JSON/PDF, 62 testy automatyczne.</p></div>
+    <div><b>0.1.0</b><span>2026-12-19</span><p>Pierwszy trening na RTX 5060: model 1M parametrów, val loss 8.52 → 1.85
+      w 41 sekund; potwierdzone pierwsze reguły gramatyczne na danych odłożonych.</p></div>
+  </div>
+</section>
+
+<section id="dokumentacja" class="wrap">
+  <h2 class="reveal">Dokumentacja</h2>
+  <div class="grid3">
+    <div class="card reveal"><h3>Instalacja</h3><pre>python -m pip install -r requirements.txt
+python main.py</pre><p>Wymaga Pythona 3.11+, PyTorch (CUDA opcjonalnie) i PySide6.</p></div>
+    <div class="card reveal"><h3>Pierwszy model</h3><ol><li>Kreator wykrywa GPU i ustawia limit 3 GB.</li>
+      <li>Utwórz model (moc 5–15%).</li><li>Training → Start (dataset „Polski Starter”).</li>
+      <li>Nauka → KNOWLEDGE TEST.</li><li>Chat – porozmawiaj z modelem.</li></ol></div>
+    <div class="card reveal"><h3>Testy</h3><pre>python -m tests.run_all</pre><p>Tokenizer, model, generowanie,
+      checkpointy, datasety, konfiguracja, VRAM, internet, synchronizacja i pełny test integracyjny.</p></div>
+  </div>
+</section>
+
+<section id="info" class="wrap">
+  <h2 class="reveal">Informacje o projekcie</h2>
+  <div class="card reveal"><p>MIKRO AI to projekt edukacyjno-badawczy: zbudować własny model językowy od podstaw i
+    uczciwie mierzyć, czego się nauczył. Procent mocy modelu opisuje jego rozmiar, a nie inteligencję. Mały model
+    często się myli – i aplikacja mówi to wprost.</p>
+    <p class="muted">Strona jest statyczna (GitHub Pages) – nie uruchamia treningu ani nie łączy się z komputerem twórcy.</p></div>
+</section>
+
+<footer><img src="assets/logo_dark.svg" alt="" width="26"> MIKRO AI · MIKRO AI STUDIO · <span id="year"></span></footer>
+<script src="app.js"></script>
+</body>
+</html>

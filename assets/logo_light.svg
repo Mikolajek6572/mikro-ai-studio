@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="256" y2="256"><stop offset="0" stop-color="#15803d"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+<radialGradient id="r"><stop offset="0" stop-color="#22c55e" stop-opacity="0.55"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+</defs>
+<polygon points="128.0,16.0 225.0,72.0 225.0,184.0 128.0,240.0 31.0,184.0 31.0,72.0" fill="#ffffff" stroke="url(#g)" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="128" cy="142" r="46" fill="url(#r)"/>
+<line x1="78" y1="88" x2="178" y2="88" stroke="#15803d" stroke-opacity="0.28" stroke-width="3"/>
+<line x1="78" y1="178" x2="128" y2="142" stroke="#15803d" stroke-opacity="0.28" stroke-width="3"/>
+<line x1="128" y1="142" x2="178" y2="178" stroke="#15803d" stroke-opacity="0.28" stroke-width="3"/>
+<line x1="78" y1="88" x2="178" y2="178" stroke="#15803d" stroke-opacity="0.28" stroke-width="3"/>
+<line x1="78" y1="178" x2="178" y2="88" stroke="#15803d" stroke-opacity="0.28" stroke-width="3"/>
+<line x1="78" y1="178" x2="78" y2="88" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+<line x1="78" y1="88" x2="128" y2="142" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+<line x1="128" y1="142" x2="178" y2="88" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+<line x1="178" y1="88" x2="178" y2="178" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+<circle cx="78" cy="178" r="12" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="78" cy="178" r="4" fill="#22c55e"/>
+<circle cx="78" cy="88" r="12" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="78" cy="88" r="4" fill="#22c55e"/>
+<circle cx="128" cy="142" r="15" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="128" cy="142" r="7" fill="#22c55e"/>
+<circle cx="178" cy="88" r="12" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="178" cy="88" r="4" fill="#22c55e"/>
+<circle cx="178" cy="178" r="12" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="178" cy="178" r="4" fill="#22c55e"/>
+</svg>
