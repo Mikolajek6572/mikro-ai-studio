@@ -1,7 +1,7 @@
 {
   "app": "MIKRO AI STUDIO",
   "schema": 1,
-  "generated": "2026-12-19T14:14:40",
+  "generated": "2026-12-19T14:54:06",
   "progress": 80,
   "milestones": [
     {
@@ -49,18 +49,18 @@
     {
       "name": "Bate 1.0",
       "icon": "🧠",
-      "version": "0.3.0",
-      "updated": "2026-12-19T13:38:32",
+      "version": "0.6.0",
+      "updated": "2026-12-19T14:49:18",
       "stats": {
         "params": 2582976,
         "power": 15,
         "layers": 3,
         "d_model": 192,
         "ctx_len": 128,
-        "steps": 375,
-        "tokens": 1044480,
-        "best_val_loss": 1.9831620633602143,
-        "completed_runs": 3,
+        "steps": 979,
+        "tokens": 3518464,
+        "best_val_loss": 1.8828584372997283,
+        "completed_runs": 6,
         "skills_confirmed": 9,
         "skills_total": 16
       }
@@ -68,18 +68,20 @@
     {
       "name": "Bate 1.1",
       "icon": "🧠",
-      "version": "0.5.0",
-      "updated": "2026-12-19T14:13:45",
+      "version": "0.10.0",
+      "updated": "2026-12-19T14:54:00",
       "stats": {
         "params": 109632000,
         "power": 100,
         "layers": 12,
         "d_model": 768,
         "ctx_len": 1024,
-        "steps": 1752,
-        "tokens": 7811072,
+        "steps": 2151,
+        "tokens": 11948032,
         "best_val_loss": 1.8270583232243855,
-        "completed_runs": 5
+        "completed_runs": 10,
+        "skills_confirmed": 10,
+        "skills_total": 16
       }
     }
   ]
