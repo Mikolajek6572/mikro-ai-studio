@@ -1,0 +1,31 @@
+{
+ "format": "mikro-web-1",
+ "models": [
+  {
+   "id": "bate-1-0-ee0c8c",
+   "name": "Bate 1.0",
+   "icon": "🧠",
+   "version": "0.3.0",
+   "params": 1525824,
+   "bytes": 1903624,
+   "layers": 3,
+   "d_model": 192,
+   "ctx_len": 128,
+   "val_loss": 1.9831620633602143,
+   "step": 180
+  },
+  {
+   "id": "bate-1-1-47a64a",
+   "name": "Bate 1.1",
+   "icon": "🧠",
+   "version": "0.4.0",
+   "params": 85819392,
+   "bytes": 86519176,
+   "layers": 12,
+   "d_model": 768,
+   "ctx_len": 1024,
+   "val_loss": 1.8270583232243855,
+   "step": 414
+  }
+ ]
+}
