@@ -1,7 +1,7 @@
 {
   "app": "MIKRO AI STUDIO",
   "schema": 1,
-  "generated": "2026-12-19T14:11:08",
+  "generated": "2026-12-19T14:14:40",
   "progress": 80,
   "milestones": [
     {
@@ -68,18 +68,18 @@
     {
       "name": "Bate 1.1",
       "icon": "🧠",
-      "version": "0.4.0",
-      "updated": "2026-12-19T13:59:12",
+      "version": "0.5.0",
+      "updated": "2026-12-19T14:13:45",
       "stats": {
         "params": 109632000,
         "power": 100,
         "layers": 12,
         "d_model": 768,
         "ctx_len": 1024,
-        "steps": 649,
-        "tokens": 3293184,
+        "steps": 1752,
+        "tokens": 7811072,
         "best_val_loss": 1.8270583232243855,
-        "completed_runs": 4
+        "completed_runs": 5
       }
     }
   ]
