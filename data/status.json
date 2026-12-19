@@ -1,4 +1,86 @@
 {
   "app": "MIKRO AI STUDIO",
-  "schema": 1
+  "schema": 1,
+  "generated": "2026-12-19T14:01:37",
+  "progress": 80,
+  "milestones": [
+    {
+      "name": "Architektura zaimplementowana i przetestowana (testy jednostkowe zielone)",
+      "done": true
+    },
+    {
+      "name": "Tokenizer zbudowany na danych",
+      "done": true
+    },
+    {
+      "name": "Pierwszy ukończony trening",
+      "done": true
+    },
+    {
+      "name": "Walidacja: val loss spadł o co najmniej 50% względem losowych wag",
+      "done": true
+    },
+    {
+      "name": "SŁOWNICTWO potwierdzone testami",
+      "done": false
+    },
+    {
+      "name": "GRAMATYKA potwierdzona testami (min. 4 z 5)",
+      "done": true
+    },
+    {
+      "name": "BUDOWANIE ZDAŃ potwierdzone testami (min. 3 z 4)",
+      "done": true
+    },
+    {
+      "name": "KONTEKST potwierdzony testami (min. 3 z 4)",
+      "done": false
+    },
+    {
+      "name": "Stabilność: 3 ukończone treningi bez błędu",
+      "done": true
+    },
+    {
+      "name": "Rozmowa: zapisana rozmowa z własnym modelem",
+      "done": true
+    }
+  ],
+  "models": [
+    {
+      "name": "Bate 1.0",
+      "icon": "🧠",
+      "version": "0.3.0",
+      "updated": "2026-12-19T13:38:32",
+      "stats": {
+        "params": 2582976,
+        "power": 15,
+        "layers": 3,
+        "d_model": 192,
+        "ctx_len": 128,
+        "steps": 375,
+        "tokens": 1044480,
+        "best_val_loss": 1.9831620633602143,
+        "completed_runs": 3,
+        "skills_confirmed": 9,
+        "skills_total": 16
+      }
+    },
+    {
+      "name": "Bate 1.1",
+      "icon": "🧠",
+      "version": "0.4.0",
+      "updated": "2026-12-19T13:59:12",
+      "stats": {
+        "params": 109632000,
+        "power": 100,
+        "layers": 12,
+        "d_model": 768,
+        "ctx_len": 1024,
+        "steps": 649,
+        "tokens": 3293184,
+        "best_val_loss": 1.8270583232243855,
+        "completed_runs": 4
+      }
+    }
+  ]
 }
