@@ -18,7 +18,7 @@
   <a class="brand" href="#top"><img src="assets/logo_dark.svg" alt="" width="34" height="34"><span>MIKRO <b>AI</b></span></a>
   <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
   <nav>
-    <a href="#rozmawiaj" class="nav-talk">💬 Rozmawiaj</a><a href="#o-projekcie">O MIKRO AI</a><a href="#podglad">Podgląd</a><a href="#rozwoj">Rozwój</a>
+    <a href="#rozmawiaj" class="nav-talk">💬 Rozmawiaj</a><a href="#ucz-razem">👥 Ucz razem</a><a href="#o-projekcie">O MIKRO AI</a><a href="#podglad">Podgląd</a><a href="#rozwoj">Rozwój</a>
     <a href="#modele">Modele</a><a href="#statystyki">Statystyki</a><a href="#wersje">Wersje</a>
     <a href="#dokumentacja">Dokumentacja</a><a href="#info">Informacje</a>
   </nav>
@@ -60,6 +60,27 @@
       <span>Limit na osobę: <b id="talk-used">0</b> / 1 200 000 tokenów · zostało <b id="talk-left">1 200 000</b></span>
       <div class="devbar small"><i id="talk-usage-fill"></i></div>
     </div>
+  </div>
+</section>
+
+<section id="ucz-razem" class="wrap">
+  <h2>👥 Ucz razem</h2>
+  <p class="lead">Kilka osób może uczyć jeden model naraz – każdy swoim komputerem i kartą graficzną.
+    Gospodarz zakłada pokój i podaje 5-literowy kod, pomocnicy dołączają i ich karty liczą razem z nim.</p>
+  <div class="grid3">
+    <div class="card reveal"><div class="ic">🔑</div><h3>Pokój z kodem</h3><p>Zakładka „Ucz razem” w aplikacji:
+      gospodarz klika „Otwórz pokój”, inni wpisują kod. Do 16 pomocników naraz.</p></div>
+    <div class="card reveal"><div class="ic">🔒</div><h3>Datasety zostają u Ciebie</h3><p>Każdy uczy na swoich tekstach,
+      a do gospodarza wracają tylko zmiany wag. Serwer niczego nie zapisuje – tylko przekazuje.</p></div>
+    <div class="card reveal"><div class="ic">💾</div><h3>Postęp na żywo</h3><p>Po każdej rundzie zmiany są uśredniane,
+      model dostaje checkpoint i nowy wynik val loss – wszyscy widzą wykres.</p></div>
+  </div>
+  <div class="card big reveal" style="margin-top:18px;border-color:#f59e0b">
+    <h3>⚠ Każdy uczestnik musi mieć zainstalowaną aplikację MIKRO AI STUDIO</h3>
+    <p>W „Ucz razem” nie da się pomagać przez przeglądarkę – każda osoba (gospodarz i pomocnicy) musi mieć
+      aplikację MIKRO AI STUDIO na swoim komputerze. Aplikację kupisz w sklepie <b>Jajferkag</b> (999 zł) –
+      w paczce jest wszystko: Python, PyTorch z CUDA i Qt. Wymagania: Windows 10/11 64-bit, ok. 7 GB miejsca,
+      karta NVIDIA mocno przyspiesza naukę.</p>
   </div>
 </section>
 
